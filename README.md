@@ -1,4 +1,6 @@
-# diary-app8 — Modul Praktikum 08: React Redux Toolkit pada React Native
+## Struktur
+- `app/`, `src/` : aplikasi React Native (Expo Router + Redux Toolkit)
+- `backend/` : REST API Express.js + MySQL (lihat backend/README.md)# diary-app8 — Modul Praktikum 08: React Redux Toolkit pada React Native
 
 Diary App dengan global state management (Redux Toolkit + React-Redux + Expo Router).
 Belum menggunakan backend/REST API/MySQL.
