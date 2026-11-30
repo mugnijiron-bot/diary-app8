@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "diary-app8",
+    "slug": "diary-app8",
+    "version": "1.0.0",
+    "scheme": "diaryapp8",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": false }
+  }
+}
